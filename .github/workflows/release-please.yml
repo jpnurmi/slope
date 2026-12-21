@@ -22,8 +22,8 @@ jobs:
         id: token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
-          client-id: ${{ secrets.AUTO_MERGE_CLIENT_ID }}
-          private-key: ${{ secrets.AUTO_MERGE_PRIVATE_KEY }}
+          client-id: ${{ secrets.JPNURMI_CLIENT_ID }}
+          private-key: ${{ secrets.JPNURMI_PRIVATE_KEY }}
           permission-contents: write
           permission-issues: write
           permission-pull-requests: write
